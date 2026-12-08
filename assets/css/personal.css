@@ -1,0 +1,85 @@
+body {
+  color: #626560;
+  font-family: "Source Sans Pro", "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+#header h1 {
+  color: #fff;
+  font-weight: 600;
+}
+
+#header .profile-affiliation {
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0.25em 0 0;
+}
+
+#header .profile-avatar {
+  display: inline-grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background: rgba(24, 22, 20, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  color: #fff;
+  font-size: 1.35em;
+  letter-spacing: 0.05em;
+}
+
+#header .profile-avatar.image {
+  width: 4.25em;
+}
+
+#main h2,
+#main h3 {
+  color: #3e423f;
+}
+
+#about .bio {
+  max-width: 38em;
+}
+
+.project-link {
+  display: block;
+  border-bottom: 0;
+  color: inherit;
+}
+
+.project-link:hover h3,
+.project-link:focus-visible h3 {
+  color: #267a64;
+}
+
+.project-link .thumb::after {
+  content: "查看仓库";
+}
+
+.project-link:hover .thumb::before,
+.project-link:focus-visible .thumb::before {
+  opacity: 1;
+}
+
+.project-link:hover .thumb::after,
+.project-link:focus-visible .thumb::after {
+  opacity: 1;
+}
+
+#contact .labeled-icons a {
+  color: #267a64;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid #267a64;
+  outline-offset: 4px;
+}
+
+#footer .copyright {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a,
+  .image.thumb::before,
+  .image.thumb::after {
+    transition: none;
+  }
+}
