@@ -13,19 +13,22 @@ body {
   margin: 0.25em 0 0;
 }
 
-#header .profile-avatar {
-  display: inline-grid;
-  place-items: center;
+#header .profile-avatar.image {
+  width: 5.75em;
   aspect-ratio: 1;
-  background: rgba(24, 22, 20, 0.5);
+  overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.65);
-  color: #fff;
-  font-size: 1.35em;
-  letter-spacing: 0.05em;
 }
 
-#header .profile-avatar.image {
-  width: 4.25em;
+#header .profile-avatar img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: right center;
+  transform: scale(2.1);
+  transform-origin: 55% 75%;
 }
 
 #main h2,

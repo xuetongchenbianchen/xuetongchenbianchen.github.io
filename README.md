@@ -5,7 +5,7 @@
 ## 更新内容
 
 - 简介、项目文字和仓库链接都可以在 `index.html` 修改。
-- 有头像后，把页首的 `BC` 替换为 `<span class="image avatar"><img src="images/avatar.jpg" alt="Bing Chen"></span>`，并把图像放进 `images/`。
+- 头像文件位于 `images/avatar.jpg`。更换照片后可以在 `assets/css/personal.css` 调整圆形取景。
 - 项目封面位于 `images/thumbs/`。替换后可以在 `index.html` 调整对应文件名。
 
 ## GitHub Pages
