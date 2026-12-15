@@ -1,74 +1,94 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Bing Chen 的学术主页，展示研究兴趣、教育经历、论文、荣誉和开源项目。">
-    <title>Bing Chen · 学术主页</title>
-    <link rel="stylesheet" href="assets/css/personal.css?v=3">
+    <meta name="description" content="Bing Chen's academic homepage, with research interests in reinforcement learning, language model agents, and proactive agents.">
+    <title>Bing Chen | Academic Homepage</title>
+    <link rel="canonical" href="https://xuetongchenbianchen.github.io/">
+    <link rel="alternate" hreflang="en" href="https://xuetongchenbianchen.github.io/">
+    <link rel="alternate" hreflang="zh-CN" href="https://xuetongchenbianchen.github.io/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://xuetongchenbianchen.github.io/">
+    <link rel="stylesheet" href="assets/css/personal.css?v=4">
   </head>
-  <body>
-    <div class="site">
-      <header class="profile">
-        <div>
-          <h1>Bing Chen</h1>
-          <p class="affiliation">重庆邮电大学</p>
-          <p class="contact" id="contact">
-            <a href="https://github.com/xuetongchenbianchen">GitHub</a>
-          </p>
+  <body id="top">
+    <header class="site-header">
+      <nav class="shell navigation" aria-label="Main navigation">
+        <a class="brand" href="#top">Bing Chen</a>
+        <div class="navigation-links">
+          <a href="#about">Research</a>
+          <a href="#education">Education</a>
+          <a href="#publications">Publications</a>
+          <a href="#honors">Honors</a>
+          <a href="#projects">Open Source</a>
         </div>
-        <div class="profile-avatar">
-          <img src="images/avatar.jpg" width="1705" height="1280" alt="Bing Chen 的头像">
+        <div class="navigation-actions">
+          <a class="github-link" id="contact" href="https://github.com/xuetongchenbianchen">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="language-switch" id="language-switch" href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
         </div>
-      </header>
-
-      <nav class="section-nav" aria-label="主页栏目">
-        <a href="#about">研究兴趣</a>
-        <a href="#education">教育经历</a>
-        <a href="#publications">论文</a>
-        <a href="#honors">荣誉</a>
-        <a href="#projects">开源项目</a>
       </nav>
+    </header>
 
-      <main id="main">
-        <section id="about" aria-labelledby="about-heading">
-          <h2 id="about-heading">研究兴趣</h2>
-          <p>我的研究兴趣包括算法设计、强化学习和大语言模型。我尤其关注面向智能体的强化学习（Agentic RL），希望探索如何利用多步交互中的反馈，让大语言模型智能体学会规划任务、使用工具，并根据执行结果调整行动。</p>
-          <p>我也关注主动智能体（Proactive Agents），想研究智能体如何从交互上下文中识别用户的潜在需求，判断是否以及何时主动提供帮助，并选择合适的行动。</p>
-        </section>
+    <main class="shell" id="main">
+      <section class="profile" aria-labelledby="profile-heading">
+        <div class="profile-copy">
+          <h1 id="profile-heading">Bing Chen</h1>
+          <p class="affiliation">Chongqing University of Posts and Telecommunications</p>
+          <p class="profile-topics">Algorithm design, reinforcement learning, and large language models</p>
+        </div>
+        <div class="profile-photo">
+          <img src="images/avatar.jpg" width="1705" height="1280" alt="Portrait of Bing Chen">
+        </div>
+      </section>
 
-        <section id="education" aria-labelledby="education-heading">
-          <h2 id="education-heading">教育经历</h2>
-          <div class="education-entry">
-            <h3>重庆邮电大学</h3>
-            <span class="secondary">在读</span>
-          </div>
-        </section>
+      <section class="content-section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">Research Interests</h2>
+        <div class="columns">
+          <article class="panel research-card">
+            <h3>Agentic RL</h3>
+            <p>How can reinforcement learning help language model agents plan tasks, use tools, and adjust their actions based on feedback across multiple steps?</p>
+          </article>
+          <article class="panel research-card">
+            <h3>Proactive Agents</h3>
+            <p>How can an agent infer what a user needs from context and decide whether, when, and how to offer help?</p>
+          </article>
+        </div>
+      </section>
 
+      <section class="content-section" id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="panel education-entry">
+          <h3>Chongqing University of Posts and Telecommunications</h3>
+          <p>Currently enrolled</p>
+        </div>
+      </section>
+
+      <div class="panel columns academic-records">
         <section id="publications" aria-labelledby="publications-heading">
-          <h2 id="publications-heading">论文</h2>
-          <p class="secondary">论文条目待补充。</p>
+          <h2 id="publications-heading">Publications</h2>
+          <p>Publication list forthcoming.</p>
         </section>
-
         <section id="honors" aria-labelledby="honors-heading">
-          <h2 id="honors-heading">荣誉</h2>
-          <p class="secondary">荣誉条目待补充。</p>
+          <h2 id="honors-heading">Honors</h2>
+          <p>Honors list forthcoming.</p>
         </section>
+      </div>
 
-        <section id="projects" aria-labelledby="projects-heading">
-          <h2 id="projects-heading">开源项目</h2>
-          <ul class="project-list" role="list">
-            <li>
-              <h3><a href="https://github.com/xuetongchenbianchen/npu-smi-enhanced">npu-smi-enhanced</a></h3>
-              <p>轻量的昇腾 NPU 命令行监控工具，可查看设备状态、利用率、显存和运行进程。</p>
-            </li>
-            <li>
-              <h3><a href="https://github.com/xuetongchenbianchen/autokernel">Ascend AutoKernel</a></h3>
-              <p>面向昇腾 NPU 的模型级性能优化框架，包含性能分析、策略选择和整模型验证。</p>
-            </li>
-          </ul>
-        </section>
-      </main>
-    </div>
+      <section class="content-section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Open Source</h2>
+        <div class="columns">
+          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/npu-smi-enhanced" aria-labelledby="monitor-title">
+            <h3 id="monitor-title">npu-smi-enhanced</h3>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+            <p>A lightweight command-line monitor for Ascend NPUs. It reports device status, utilization, memory usage, and running processes.</p>
+          </a>
+          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/autokernel" aria-labelledby="autokernel-title">
+            <h3 id="autokernel-title">Ascend AutoKernel</h3>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+            <p>A model-level performance optimization framework for Ascend NPUs that brings together profiling, strategy selection, and full-model validation.</p>
+          </a>
+        </div>
+      </section>
+    </main>
   </body>
 </html>

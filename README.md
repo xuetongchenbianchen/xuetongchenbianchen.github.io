@@ -1,19 +1,20 @@
-# Bing Chen 的学术主页
+# Bing Chen's academic homepage
 
-主页内容在 `index.html`。可以直接用浏览器打开，也可以从仓库根目录启动静态服务器。样式和头像均保存在仓库内。
+The default homepage is in English at `index.html`. The Chinese version is at `zh/index.html`. Both pages use the same stylesheet and portrait.
 
-## 更新内容
+## Preview and update
 
-- 在 `index.html` 编辑研究兴趣、教育经历、论文、荣誉和开源项目。
-- 头像文件位于 `images/avatar.jpg`。更换照片后可以在 `assets/css/personal.css` 调整圆形取景。
+- Run `python -m http.server 8000` from the repository root and open `http://localhost:8000/`.
+- Edit the corresponding sections in both HTML files when updating research, education, publications, honors, or projects.
+- Update `assets/css/personal.css` for the layout and `images/avatar.jpg` for the portrait.
 
-## GitHub Pages
+## Deployment
 
-站点从 `main` 分支的根目录发布。初次设置可参考 [GitHub Pages 文档](https://docs.github.com/zh/pages/getting-started-with-github-pages/creating-a-github-pages-site)。
+GitHub Pages publishes the repository root from `main`. [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 
-## 版式参考与署名
+## Credits
 
-学术版式采用白底单页和简洁的栏目导航。 [Aviral Kumar 的主页](https://aviralkumar2907.github.io/) · [al-folio 示例](https://alshedivat.github.io/al-folio/)
+The local web fonts use the SIL Open Font License. [DM Sans](https://fonts.google.com/specimen/DM+Sans) · [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif)
 
-早期页面使用 HTML5 UP 的 Strata 模板和 Unsplash 演示配图。模板采用 CC BY 3.0 授权。 [Strata](https://html5up.net/strata) · [授权说明](https://html5up.net/license) · [Unsplash](https://unsplash.com/)
+The first version used the Strata template from HTML5 UP and sample photos from Unsplash. Strata is licensed under CC BY 3.0. [Strata](https://html5up.net/strata) · [License](https://html5up.net/license) · [Unsplash](https://unsplash.com/)
 
