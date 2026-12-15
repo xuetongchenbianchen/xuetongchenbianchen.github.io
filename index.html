@@ -9,7 +9,7 @@
     <link rel="alternate" hreflang="en" href="https://xuetongchenbianchen.github.io/">
     <link rel="alternate" hreflang="zh-CN" href="https://xuetongchenbianchen.github.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://xuetongchenbianchen.github.io/">
-    <link rel="stylesheet" href="assets/css/personal.css?v=4">
+    <link rel="stylesheet" href="assets/css/personal.css?v=5">
   </head>
   <body id="top">
     <header class="site-header">
@@ -22,73 +22,73 @@
           <a href="#honors">Honors</a>
           <a href="#projects">Open Source</a>
         </div>
-        <div class="navigation-actions">
-          <a class="github-link" id="contact" href="https://github.com/xuetongchenbianchen">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="language-switch" id="language-switch" href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
-        </div>
+        <a class="language-switch" id="language-switch" href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
       </nav>
     </header>
 
-    <main class="shell" id="main">
+    <main class="shell page-layout" id="main">
       <section class="profile" aria-labelledby="profile-heading">
+        <div class="profile-photo">
+          <img src="images/avatar.jpg" width="1705" height="1280" alt="Portrait of Bing Chen">
+        </div>
         <div class="profile-copy">
           <h1 id="profile-heading">Bing Chen</h1>
           <p class="affiliation">Chongqing University of Posts and Telecommunications</p>
           <p class="profile-topics">Algorithm design, reinforcement learning, and large language models</p>
-        </div>
-        <div class="profile-photo">
-          <img src="images/avatar.jpg" width="1705" height="1280" alt="Portrait of Bing Chen">
+          <a class="github-link" id="contact" href="https://github.com/xuetongchenbianchen">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
-      <section class="content-section" id="about" aria-labelledby="about-heading">
-        <h2 id="about-heading">Research Interests</h2>
-        <div class="columns">
-          <article class="panel research-card">
-            <h3>Agentic RL</h3>
-            <p>How can reinforcement learning help language model agents plan tasks, use tools, and adjust their actions based on feedback across multiple steps?</p>
-          </article>
-          <article class="panel research-card">
-            <h3>Proactive Agents</h3>
-            <p>How can an agent infer what a user needs from context and decide whether, when, and how to offer help?</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section" id="education" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <div class="panel education-entry">
-          <h3>Chongqing University of Posts and Telecommunications</h3>
-          <p>Currently enrolled</p>
-        </div>
-      </section>
-
-      <div class="panel columns academic-records">
-        <section id="publications" aria-labelledby="publications-heading">
-          <h2 id="publications-heading">Publications</h2>
-          <p>Publication list forthcoming.</p>
+      <div class="content">
+        <section class="content-section" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">Research Interests</h2>
+          <div class="research-list">
+            <article class="research-entry">
+              <h3>Agentic RL</h3>
+              <p>How can reinforcement learning help language model agents plan tasks, use tools, and adjust their actions based on feedback across multiple steps?</p>
+            </article>
+            <article class="research-entry">
+              <h3>Proactive Agents</h3>
+              <p>How can an agent infer what a user needs from context and decide whether, when, and how to offer help?</p>
+            </article>
+          </div>
         </section>
-        <section id="honors" aria-labelledby="honors-heading">
-          <h2 id="honors-heading">Honors</h2>
-          <p>Honors list forthcoming.</p>
+
+        <section class="content-section" id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+          <div class="education-entry">
+            <h3>Chongqing University of Posts and Telecommunications</h3>
+            <p>Currently enrolled</p>
+          </div>
+        </section>
+
+        <div class="academic-records">
+          <section id="publications" aria-labelledby="publications-heading">
+            <h2 id="publications-heading">Publications</h2>
+            <p>Publication list forthcoming.</p>
+          </section>
+          <section id="honors" aria-labelledby="honors-heading">
+            <h2 id="honors-heading">Honors</h2>
+            <p>Honors list forthcoming.</p>
+          </section>
+        </div>
+
+        <section class="content-section" id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Open Source</h2>
+          <div class="project-list">
+            <a class="project-entry" href="https://github.com/xuetongchenbianchen/npu-smi-enhanced" aria-labelledby="monitor-title">
+              <h3 id="monitor-title">npu-smi-enhanced</h3>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p>A lightweight command-line monitor for Ascend NPUs. It reports device status, utilization, memory usage, and running processes.</p>
+            </a>
+            <a class="project-entry" href="https://github.com/xuetongchenbianchen/autokernel" aria-labelledby="autokernel-title">
+              <h3 id="autokernel-title">Ascend AutoKernel</h3>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p>A model-level performance optimization framework for Ascend NPUs that brings together profiling, strategy selection, and full-model validation.</p>
+            </a>
+          </div>
         </section>
       </div>
-
-      <section class="content-section" id="projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Open Source</h2>
-        <div class="columns">
-          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/npu-smi-enhanced" aria-labelledby="monitor-title">
-            <h3 id="monitor-title">npu-smi-enhanced</h3>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-            <p>A lightweight command-line monitor for Ascend NPUs. It reports device status, utilization, memory usage, and running processes.</p>
-          </a>
-          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/autokernel" aria-labelledby="autokernel-title">
-            <h3 id="autokernel-title">Ascend AutoKernel</h3>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-            <p>A model-level performance optimization framework for Ascend NPUs that brings together profiling, strategy selection, and full-model validation.</p>
-          </a>
-        </div>
-      </section>
     </main>
   </body>
 </html>

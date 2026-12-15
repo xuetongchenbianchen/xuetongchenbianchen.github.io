@@ -9,7 +9,7 @@
     <link rel="alternate" hreflang="en" href="https://xuetongchenbianchen.github.io/">
     <link rel="alternate" hreflang="zh-CN" href="https://xuetongchenbianchen.github.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://xuetongchenbianchen.github.io/">
-    <link rel="stylesheet" href="../assets/css/personal.css?v=4">
+    <link rel="stylesheet" href="../assets/css/personal.css?v=5">
   </head>
   <body id="top">
     <header class="site-header">
@@ -22,73 +22,73 @@
           <a href="#honors">荣誉</a>
           <a href="#projects">开源项目</a>
         </div>
-        <div class="navigation-actions">
-          <a class="github-link" id="contact" href="https://github.com/xuetongchenbianchen">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="language-switch" id="language-switch" href="../" lang="en" hreflang="en">English</a>
-        </div>
+        <a class="language-switch" id="language-switch" href="../" lang="en" hreflang="en">English</a>
       </nav>
     </header>
 
-    <main class="shell" id="main">
+    <main class="shell page-layout" id="main">
       <section class="profile" aria-labelledby="profile-heading">
+        <div class="profile-photo">
+          <img src="../images/avatar.jpg" width="1705" height="1280" alt="Bing Chen 的肖像">
+        </div>
         <div class="profile-copy">
           <h1 id="profile-heading">Bing Chen</h1>
           <p class="affiliation">重庆邮电大学</p>
           <p class="profile-topics"><span>算法设计、</span><span>强化学习</span><span>与大语言模型</span></p>
-        </div>
-        <div class="profile-photo">
-          <img src="../images/avatar.jpg" width="1705" height="1280" alt="Bing Chen 的肖像">
+          <a class="github-link" id="contact" href="https://github.com/xuetongchenbianchen">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
-      <section class="content-section" id="about" aria-labelledby="about-heading">
-        <h2 id="about-heading">研究兴趣</h2>
-        <div class="columns">
-          <article class="panel research-card">
-            <h3>面向智能体的强化学习（Agentic RL）</h3>
-            <p>我关注如何利用多步交互中的反馈，让大语言模型智能体学会规划任务、使用工具，并根据执行结果调整行动。</p>
-          </article>
-          <article class="panel research-card">
-            <h3>主动智能体</h3>
-            <p>我想研究智能体如何根据上下文识别用户的潜在需求，判断是否以及何时主动提供帮助，并选择合适的行动。</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section" id="education" aria-labelledby="education-heading">
-        <h2 id="education-heading">教育经历</h2>
-        <div class="panel education-entry">
-          <h3>重庆邮电大学</h3>
-          <p>在读</p>
-        </div>
-      </section>
-
-      <div class="panel columns academic-records">
-        <section id="publications" aria-labelledby="publications-heading">
-          <h2 id="publications-heading">论文</h2>
-          <p>论文条目待补充。</p>
+      <div class="content">
+        <section class="content-section" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">研究兴趣</h2>
+          <div class="research-list">
+            <article class="research-entry">
+              <h3>面向智能体的强化学习（Agentic RL）</h3>
+              <p>我关注如何利用多步交互中的反馈，让大语言模型智能体学会规划任务、使用工具，并根据执行结果调整行动。</p>
+            </article>
+            <article class="research-entry">
+              <h3>主动智能体</h3>
+              <p>我想研究智能体如何根据上下文识别用户的潜在需求，判断是否以及何时主动提供帮助，并选择合适的行动。</p>
+            </article>
+          </div>
         </section>
-        <section id="honors" aria-labelledby="honors-heading">
-          <h2 id="honors-heading">荣誉</h2>
-          <p>荣誉条目待补充。</p>
+
+        <section class="content-section" id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading">教育经历</h2>
+          <div class="education-entry">
+            <h3>重庆邮电大学</h3>
+            <p>在读</p>
+          </div>
+        </section>
+
+        <div class="academic-records">
+          <section id="publications" aria-labelledby="publications-heading">
+            <h2 id="publications-heading">论文</h2>
+            <p>论文条目待补充。</p>
+          </section>
+          <section id="honors" aria-labelledby="honors-heading">
+            <h2 id="honors-heading">荣誉</h2>
+            <p>荣誉条目待补充。</p>
+          </section>
+        </div>
+
+        <section class="content-section" id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">开源项目</h2>
+          <div class="project-list">
+            <a class="project-entry" href="https://github.com/xuetongchenbianchen/npu-smi-enhanced" aria-labelledby="monitor-title">
+              <h3 id="monitor-title">npu-smi-enhanced</h3>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p>轻量的昇腾 NPU 命令行监控工具，可查看设备状态、利用率、显存和运行进程。</p>
+            </a>
+            <a class="project-entry" href="https://github.com/xuetongchenbianchen/autokernel" aria-labelledby="autokernel-title">
+              <h3 id="autokernel-title">Ascend AutoKernel</h3>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p>面向昇腾 NPU 的模型级性能优化框架，包含性能分析、策略选择和整模型验证。</p>
+            </a>
+          </div>
         </section>
       </div>
-
-      <section class="content-section" id="projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">开源项目</h2>
-        <div class="columns">
-          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/npu-smi-enhanced" aria-labelledby="monitor-title">
-            <h3 id="monitor-title">npu-smi-enhanced</h3>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-            <p>轻量的昇腾 NPU 命令行监控工具，可查看设备状态、利用率、显存和运行进程。</p>
-          </a>
-          <a class="panel project-card" href="https://github.com/xuetongchenbianchen/autokernel" aria-labelledby="autokernel-title">
-            <h3 id="autokernel-title">Ascend AutoKernel</h3>
-            <span class="project-arrow" aria-hidden="true">↗</span>
-            <p>面向昇腾 NPU 的模型级性能优化框架，包含性能分析、策略选择和整模型验证。</p>
-          </a>
-        </div>
-      </section>
     </main>
   </body>
 </html>
