@@ -1,0 +1,56 @@
+:root:not([data-theme="dark"]) {
+  --global-link-color: #216783;
+  --global-link-color-visited: #216783;
+}
+
+.masthead,
+#main,
+.page__footer {
+  animation: none;
+}
+
+.page__footer {
+  position: static;
+  color: var(--global-text-color);
+}
+
+.author__urls-wrapper button {
+  color: var(--global-text-color);
+}
+
+.author__avatar .author__avatar-image {
+  aspect-ratio: 1;
+  max-inline-size: 175px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.author__avatar .author__avatar-image img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: right center;
+  transform: scale(1.65);
+  transform-origin: 50% 85%;
+}
+
+.author__urls li.author__desktop {
+  white-space: normal;
+}
+
+.page__content section[id] {
+  scroll-margin-block-start: 5rem;
+}
+
+.fa-solid {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+}
+
+.fa-building-columns::before {
+  content: "\f19c";
+}

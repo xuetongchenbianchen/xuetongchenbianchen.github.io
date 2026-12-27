@@ -1,0 +1,45 @@
+{% assign navigation = site.data.navigation[page.lang] | default: site.data.navigation.en %}
+{% if page.lang == "zh-CN" %}
+  {% assign home = "/zh/" %}
+  {% assign other_home = "/" %}
+  {% assign other_language = "en" %}
+  {% assign language_label = "English" %}
+  {% assign navigation_label = "主页导航" %}
+  {% assign menu_label = "更多栏目" %}
+  {% assign theme_label = "切换配色" %}
+{% else %}
+  {% assign home = "/" %}
+  {% assign other_home = "/zh/" %}
+  {% assign other_language = "zh-CN" %}
+  {% assign language_label = "中文" %}
+  {% assign navigation_label = "Main navigation" %}
+  {% assign menu_label = "More sections" %}
+  {% assign theme_label = "Toggle color theme" %}
+{% endif %}
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="{{ navigation_label }}">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist selected">
+            <a href="{{ home | relative_url }}">{{ site.title }}</a>
+          </li>
+          {% for link in navigation %}
+            <li class="masthead__menu-item">
+              <a href="{{ link.url }}">{{ link.title }}</a>
+            </li>
+          {% endfor %}
+          <li class="masthead__menu-item persist tail">
+            <a id="language-switch" href="{{ other_home | relative_url }}" hreflang="{{ other_language }}" lang="{{ other_language }}">{{ language_label }}</a>
+          </li>
+          <li id="theme-toggle" class="masthead__menu-item persist">
+            <button type="button" aria-label="{{ theme_label }}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i></button>
+          </li>
+        </ul>
+        <button class="greedy-nav__toggle" type="button" aria-label="{{ menu_label }}" aria-controls="more-navigation" aria-expanded="false"><span class="navicon"></span></button>
+        <ul id="more-navigation" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

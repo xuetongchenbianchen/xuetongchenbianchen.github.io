@@ -1,0 +1,23 @@
+en:
+  - title: Research
+    url: "#about"
+  - title: Education
+    url: "#education"
+  - title: Publications
+    url: "#publications"
+  - title: Honors
+    url: "#honors"
+  - title: Open Source
+    url: "#projects"
+
+zh-CN:
+  - title: 研究兴趣
+    url: "#about"
+  - title: 教育经历
+    url: "#education"
+  - title: 论文
+    url: "#publications"
+  - title: 荣誉
+    url: "#honors"
+  - title: 开源项目
+    url: "#projects"

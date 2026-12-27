@@ -1,20 +1,23 @@
 # Bing Chen's academic homepage
 
-The default homepage is in English at `index.html`. The Chinese version is at `zh/index.html`. Both pages use the same stylesheet and portrait.
+This GitHub Pages site uses [Academic Pages](https://github.com/academicpages/academicpages.github.io) as its Jekyll theme. The theme revision is pinned in `_config.yml`. The stylesheet is compiled from that revision with Dart Sass for compatibility with the GitHub Pages branch builder.
 
 ## Preview and update
 
-- Run `python -m http.server 8000` from the repository root and open `http://localhost:8000/`.
-- Edit the corresponding sections in both HTML files when updating research, education, publications, honors, or projects.
-- Update `assets/css/personal.css` for the layout and `images/avatar.jpg` for the portrait.
+Run `bundle install` and then `bundle exec jekyll serve`. Open `http://localhost:4000/` for English or `http://localhost:4000/zh/` for Chinese.
 
-## Deployment
+- Edit `index.html` and `zh/index.html` for the homepage content.
+- Edit `_config.yml`, `_data/authors.yml`, and `_data/navigation.yml` for the profile details and navigation.
+- The site publishes from the root of `main`.
 
-GitHub Pages publishes the repository root from `main`. [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+If you edit the theme scripts, rebuild their browser bundle from the repository root with Node.js.
+
+```sh
+npx uglify-js@3.19.3 assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
+```
 
 ## Credits
 
-The local web fonts use the SIL Open Font License. [DM Sans](https://fonts.google.com/specimen/DM+Sans) · [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif)
+The Academic Pages theme and its original Minimal Mistakes work are distributed under the [MIT license](LICENSE-Academic-Pages.txt). Local adjustments to the masthead and author sidebar support both language editions.
 
-The first version used the Strata template from HTML5 UP and sample photos from Unsplash. Strata is licensed under CC BY 3.0. [Strata](https://html5up.net/strata) · [License](https://html5up.net/license) · [Unsplash](https://unsplash.com/)
-
+The original site used [Strata by HTML5 UP](https://html5up.net/strata), licensed under [CC BY 3.0](LICENSE.txt), and sample photos from [Unsplash](https://unsplash.com/). Local DM Sans and Instrument Serif font files are distributed under the SIL Open Font License.

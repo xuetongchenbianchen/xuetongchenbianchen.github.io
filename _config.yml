@@ -1,0 +1,34 @@
+locale: en-US
+title: Bing Chen
+name: Bing Chen
+title_separator: "|"
+description: Bing Chen's academic homepage
+url: https://xuetongchenbianchen.github.io
+baseurl: ""
+repository: xuetongchenbianchen/xuetongchenbianchen.github.io
+og_image: avatar.jpg
+
+remote_theme: academicpages/academicpages.github.io@c433dbd4f9f8295b9c010e33d764699220abf83b
+site_theme: default
+
+author:
+  name: Bing Chen
+  avatar: avatar.jpg
+  employer: Chongqing University of Posts and Telecommunications
+  github: xuetongchenbianchen
+
+atom_feed:
+  hide: true
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - assets/css/main.css
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/theme.js
