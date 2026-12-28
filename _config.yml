@@ -7,6 +7,7 @@ url: https://xuetongchenbianchen.github.io
 baseurl: ""
 repository: xuetongchenbianchen/xuetongchenbianchen.github.io
 og_image: avatar.jpg
+cv_path: /files/Bing-Chen-CV.pdf
 
 remote_theme: academicpages/academicpages.github.io@c433dbd4f9f8295b9c010e33d764699220abf83b
 site_theme: default
@@ -14,6 +15,8 @@ site_theme: default
 author:
   name: Bing Chen
   avatar: avatar.jpg
+  bio: Research Assistant
+  employer: The Chinese University of Hong Kong, Shenzhen
   alumni_of: Chongqing University of Posts and Telecommunications
   github: xuetongchenbianchen
 

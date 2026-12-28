@@ -30,6 +30,11 @@
               <a href="{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+          {% if site.cv_path %}
+            <li class="masthead__menu-item">
+              <a href="{{ site.cv_path | relative_url }}" type="application/pdf" hreflang="en">{% if page.lang == "zh-CN" %}简历{% else %}CV{% endif %}</a>
+            </li>
+          {% endif %}
           <li class="masthead__menu-item persist tail">
             <a id="language-switch" href="{{ other_home | relative_url }}" hreflang="{{ other_language }}" lang="{{ other_language }}">{{ language_label }}</a>
           </li>
