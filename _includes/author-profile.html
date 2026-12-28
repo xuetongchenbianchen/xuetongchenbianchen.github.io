@@ -32,6 +32,13 @@
       {% if author.employer %}
         <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>
       {% endif %}
+      {% if author.alumni_of %}
+        <li class="author__desktop" itemprop="alumniOf" itemscope itemtype="https://schema.org/CollegeOrUniversity">
+          <i class="fas fa-fw fa-graduation-cap icon-pad-right" aria-hidden="true"></i>
+          <span class="sr-only">{% if page.lang == "zh-CN" %}毕业院校{% else %}Alma mater{% endif %}</span>
+          <span itemprop="name">{{ author.alumni_of | escape }}</span>
+        </li>
+      {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
